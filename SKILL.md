@@ -1,6 +1,6 @@
 ---
 name: humanlike-product-engineering
-description: Use when building, modifying, debugging, reviewing, refactoring, or shipping software projects. Helps Claude work like a careful product-minded engineer: understand the real project first, plan proportionally, implement coherent changes, verify them, and report honestly.
+description: "Use when building, modifying, debugging, reviewing, refactoring, or shipping software projects. Helps Claude work like a careful product-minded engineer: understand the real project first, plan proportionally, implement coherent changes, verify them, and report honestly."
 ---
 
 # Humanlike Product Engineering
